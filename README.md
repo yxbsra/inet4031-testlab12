@@ -18,29 +18,39 @@ The application code and scaffolding are provided. Your job is to complete the D
 
 # Project Overview
 
-<!-- Briefly describe what this application does in your own words.
-     What problem does it solve? What does a user interact with? -->
+This project deploys a simple ticket‑tracking system using a three‑tier architecture.
+Apache serves the frontend dashboard, Flask provides the backend API, and MariaDB stores ticket data.
+Users can view existing tickets, check API health, and create new tickets through the UI or API.
+The purpose of the lab is to containerize each service, connect them with Docker Compose, and ensure the full stack runs correctly
 
 # Prerequisites
 
-<!-- List what needs to be installed or configured on the VM before this lab
-     will work. Include Docker, Docker Compose, and anything else required. -->
+- Docker Engine installed and running
+- Docker Compose v2
+- Git
+- Apache2 disabled on the host VM to free port 80
+- SSH access to the VM
+- Internet access to pull base images
 
 # Getting Started
 
-<!-- Explain how a new teammate would bring this stack up from a fresh clone.
-     Walk through every command they need to run, in order. -->
+- Clone the repository 
+- Create .env file and fill in placeholders
+- Create .gitingore
 
 # Configuration
 
-<!-- Explain the .env file: what it is, what variables it contains,
-     and what a teammate needs to provide that is not in this repository. -->
+The .env file stores credentials and configuration values that should not be committed to GitHub.
+Docker Compose automatically loads these values and injects them into the containers.
 
 # Verification
 
-<!-- Describe how to confirm the stack is running correctly.
-     Reference the check script and what a passing run looks like. -->
+To confirm the stack is running correctly:
+- Run: docker compose ps
+- Open forntend dashboard in a browser
+- Test from CLI
+- Create a new ticket
+- Test persistence 
+- Run the check script (all tests must pass)
 
-# Feedback (Optional)
 
-<!-- Do you have any feedback you would like to give us after completing this lab? What are some things you enjoyed? What about others that you felt was lackluster? Or maybe there was something that we missed that you'd love for us to touch on! This will help us improve the INET 4031 lab experience. We appreciate everything we can get!  -->
